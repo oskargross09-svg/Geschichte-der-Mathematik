@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-11-29_fermat-randnotiz.json
+run: 20261128T235456
+Fertig: https://youtu.be/IzRmcX-mC4g
+Status: private
+VIDEO_ID=IzRmcX-mC4g
+Veröffentlichung geplant: 2026-11-29T16:00:00Z
+rc=0
