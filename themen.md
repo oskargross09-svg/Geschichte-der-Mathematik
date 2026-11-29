@@ -11,7 +11,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Fibonacci und die Kaninchen-Aufgabe (Liber Abaci, 1202) (2026-11-27)
 - [x] Ramanujans Brief an Hardy und die Taxi-Zahl 1729 (2026-11-28)
 - [x] Fermats Randnotiz: „Der Rand ist zu schmal“ (2026-11-29)
-- [ ] Évariste Galois: die Nacht vor dem Duell
+- [x] Évariste Galois: die Nacht vor dem Duell (2026-11-30)
 - [ ] Sophie Germain schreibt als „Monsieur Le Blanc“ an Gauss
 - [ ] Thales misst die Höhe der Cheops-Pyramide
 - [ ] Ada Lovelace schreibt das erste Computerprogramm
