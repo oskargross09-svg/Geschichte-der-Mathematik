@@ -10,7 +10,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Euler und die sieben Brücken von Königsberg (2026-11-26)
 - [x] Fibonacci und die Kaninchen-Aufgabe (Liber Abaci, 1202) (2026-11-27)
 - [x] Ramanujans Brief an Hardy und die Taxi-Zahl 1729 (2026-11-28)
-- [ ] Fermats Randnotiz: „Der Rand ist zu schmal“
+- [x] Fermats Randnotiz: „Der Rand ist zu schmal“ (2026-11-29)
 - [ ] Évariste Galois: die Nacht vor dem Duell
 - [ ] Sophie Germain schreibt als „Monsieur Le Blanc“ an Gauss
 - [ ] Thales misst die Höhe der Cheops-Pyramide
