@@ -13,7 +13,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Fermats Randnotiz: „Der Rand ist zu schmal“ (2026-11-29)
 - [x] Évariste Galois: die Nacht vor dem Duell (2026-11-30)
 - [x] Sophie Germain schreibt als „Monsieur Le Blanc“ an Gauss (2026-12-01)
-- [ ] Thales misst die Höhe der Cheops-Pyramide
+- [x] Thales misst die Höhe der Cheops-Pyramide (2026-12-02)
 - [ ] Ada Lovelace schreibt das erste Computerprogramm
 - [ ] Die Null kommt nach Europa
 - [ ] Al-Chwarizmi: woher die Wörter Algebra und Algorithmus kommen
