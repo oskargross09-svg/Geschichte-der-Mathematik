@@ -12,7 +12,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Ramanujans Brief an Hardy und die Taxi-Zahl 1729 (2026-11-28)
 - [x] Fermats Randnotiz: „Der Rand ist zu schmal“ (2026-11-29)
 - [x] Évariste Galois: die Nacht vor dem Duell (2026-11-30)
-- [ ] Sophie Germain schreibt als „Monsieur Le Blanc“ an Gauss
+- [x] Sophie Germain schreibt als „Monsieur Le Blanc“ an Gauss (2026-12-01)
 - [ ] Thales misst die Höhe der Cheops-Pyramide
 - [ ] Ada Lovelace schreibt das erste Computerprogramm
 - [ ] Die Null kommt nach Europa
