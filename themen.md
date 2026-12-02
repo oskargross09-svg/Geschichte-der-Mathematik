@@ -14,7 +14,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Évariste Galois: die Nacht vor dem Duell (2026-11-30)
 - [x] Sophie Germain schreibt als „Monsieur Le Blanc“ an Gauss (2026-12-01)
 - [x] Thales misst die Höhe der Cheops-Pyramide (2026-12-02)
-- [ ] Ada Lovelace schreibt das erste Computerprogramm
+- [x] Ada Lovelace schreibt das erste Computerprogramm (2026-12-03)
 - [ ] Die Null kommt nach Europa
 - [ ] Al-Chwarizmi: woher die Wörter Algebra und Algorithmus kommen
 - [ ] Archimedes: „Störe meine Kreise nicht!“ (Legende, 212 v. Chr.)
