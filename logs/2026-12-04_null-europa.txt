@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-04_null-europa.json
+run: 20261203T235814
+Fertig: https://youtu.be/GnzFvGQEpxc
+Status: private
+VIDEO_ID=GnzFvGQEpxc
+Veröffentlichung geplant: 2026-12-04T16:00:00Z
+rc=0
