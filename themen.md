@@ -15,7 +15,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Sophie Germain schreibt als „Monsieur Le Blanc“ an Gauss (2026-12-01)
 - [x] Thales misst die Höhe der Cheops-Pyramide (2026-12-02)
 - [x] Ada Lovelace schreibt das erste Computerprogramm (2026-12-03)
-- [ ] Die Null kommt nach Europa
+- [x] Die Null kommt nach Europa (2026-12-04)
 - [ ] Al-Chwarizmi: woher die Wörter Algebra und Algorithmus kommen
 - [ ] Archimedes: „Störe meine Kreise nicht!“ (Legende, 212 v. Chr.)
 - [ ] Das Basler Problem: Euler und die Bernoullis
