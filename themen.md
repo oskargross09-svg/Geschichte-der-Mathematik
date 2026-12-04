@@ -16,7 +16,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Thales misst die Höhe der Cheops-Pyramide (2026-12-02)
 - [x] Ada Lovelace schreibt das erste Computerprogramm (2026-12-03)
 - [x] Die Null kommt nach Europa (2026-12-04)
-- [ ] Al-Chwarizmi: woher die Wörter Algebra und Algorithmus kommen
+- [x] Al-Chwarizmi: woher die Wörter Algebra und Algorithmus kommen (2026-12-05)
 - [ ] Archimedes: „Störe meine Kreise nicht!“ (Legende, 212 v. Chr.)
 - [ ] Das Basler Problem: Euler und die Bernoullis
 - [ ] Buffons Nadel: Pi mit Stöckchen auf dem Boden
