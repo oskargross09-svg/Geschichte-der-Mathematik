@@ -17,7 +17,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Ada Lovelace schreibt das erste Computerprogramm (2026-12-03)
 - [x] Die Null kommt nach Europa (2026-12-04)
 - [x] Al-Chwarizmi: woher die Wörter Algebra und Algorithmus kommen (2026-12-05)
-- [ ] Archimedes: „Störe meine Kreise nicht!“ (Legende, 212 v. Chr.)
+- [x] Archimedes: „Störe meine Kreise nicht!“ (Legende, 212 v. Chr.) (2026-12-06)
 - [ ] Das Basler Problem: Euler und die Bernoullis
 - [ ] Buffons Nadel: Pi mit Stöckchen auf dem Boden
 - [ ] Tartaglia gegen Cardano: der Streit um die kubische Gleichung
