@@ -18,7 +18,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Die Null kommt nach Europa (2026-12-04)
 - [x] Al-Chwarizmi: woher die Wörter Algebra und Algorithmus kommen (2026-12-05)
 - [x] Archimedes: „Störe meine Kreise nicht!“ (Legende, 212 v. Chr.) (2026-12-06)
-- [ ] Das Basler Problem: Euler und die Bernoullis
+- [x] Das Basler Problem: Euler und die Bernoullis (2026-12-07)
 - [ ] Buffons Nadel: Pi mit Stöckchen auf dem Boden
 - [ ] Tartaglia gegen Cardano: der Streit um die kubische Gleichung
 - [ ] Newton gegen Leibniz: Wer erfand die Infinitesimalrechnung?
