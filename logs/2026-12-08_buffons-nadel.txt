@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-08_buffons-nadel.json
+run: 20261207T235217
+Fertig: https://youtu.be/LkuXHkcjULE
+Status: private
+VIDEO_ID=LkuXHkcjULE
+Veröffentlichung geplant: 2026-12-08T16:00:00Z
+rc=0
