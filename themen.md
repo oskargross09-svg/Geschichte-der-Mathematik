@@ -20,7 +20,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Archimedes: „Störe meine Kreise nicht!“ (Legende, 212 v. Chr.) (2026-12-06)
 - [x] Das Basler Problem: Euler und die Bernoullis (2026-12-07)
 - [x] Buffons Nadel: Pi mit Stöckchen auf dem Boden (2026-12-08)
-- [ ] Tartaglia gegen Cardano: der Streit um die kubische Gleichung
+- [x] Tartaglia gegen Cardano: der Streit um die kubische Gleichung (2026-12-09)
 - [ ] Newton gegen Leibniz: Wer erfand die Infinitesimalrechnung?
 - [ ] Kepler und die Weinfässer (Fassregel, 1615)
 - [ ] Descartes und die Fliege an der Decke (Legende) – Koordinaten
