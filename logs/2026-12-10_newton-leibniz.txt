@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-10_newton-leibniz.json
+run: 20261209T235449
+Fertig: https://youtu.be/xBkvZcbjsUE
+Status: private
+VIDEO_ID=xBkvZcbjsUE
+Veröffentlichung geplant: 2026-12-10T16:00:00Z
+rc=0
