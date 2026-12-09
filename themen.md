@@ -21,7 +21,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Das Basler Problem: Euler und die Bernoullis (2026-12-07)
 - [x] Buffons Nadel: Pi mit Stöckchen auf dem Boden (2026-12-08)
 - [x] Tartaglia gegen Cardano: der Streit um die kubische Gleichung (2026-12-09)
-- [ ] Newton gegen Leibniz: Wer erfand die Infinitesimalrechnung?
+- [x] Newton gegen Leibniz: Wer erfand die Infinitesimalrechnung? (2026-12-10)
 - [ ] Kepler und die Weinfässer (Fassregel, 1615)
 - [ ] Descartes und die Fliege an der Decke (Legende) – Koordinaten
 - [ ] Napier erfindet die Logarithmen
