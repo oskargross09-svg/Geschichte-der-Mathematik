@@ -23,7 +23,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Tartaglia gegen Cardano: der Streit um die kubische Gleichung (2026-12-09)
 - [x] Newton gegen Leibniz: Wer erfand die Infinitesimalrechnung? (2026-12-10)
 - [x] Kepler und die Weinfässer (Fassregel, 1615) (2026-12-11)
-- [ ] Descartes und die Fliege an der Decke (Legende) – Koordinaten
+- [x] Descartes und die Fliege an der Decke (Legende) – Koordinaten (2026-12-12)
 - [ ] Napier erfindet die Logarithmen
 - [ ] Zenons Paradox: Achilles und die Schildkröte
 - [ ] Hypatia von Alexandria
