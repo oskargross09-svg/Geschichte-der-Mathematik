@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-12_descartes-fliege.json
+run: 20261211T235728
+Fertig: https://youtu.be/t86zKyKYJkY
+Status: private
+VIDEO_ID=t86zKyKYJkY
+Veröffentlichung geplant: 2026-12-12T16:00:00Z
+rc=0
