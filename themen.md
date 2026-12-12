@@ -24,7 +24,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Newton gegen Leibniz: Wer erfand die Infinitesimalrechnung? (2026-12-10)
 - [x] Kepler und die Weinfässer (Fassregel, 1615) (2026-12-11)
 - [x] Descartes und die Fliege an der Decke (Legende) – Koordinaten (2026-12-12)
-- [ ] Napier erfindet die Logarithmen
+- [x] Napier erfindet die Logarithmen (2026-12-13)
 - [ ] Zenons Paradox: Achilles und die Schildkröte
 - [ ] Hypatia von Alexandria
 - [ ] Emmy Noether und ihr Satz über Symmetrien
