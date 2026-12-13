@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-14_zenon-achilles.json
+run: 20261213T235218
+Fertig: https://youtu.be/isAci4JBmzo
+Status: private
+VIDEO_ID=isAci4JBmzo
+Veröffentlichung geplant: 2026-12-14T16:00:00Z
+rc=0
