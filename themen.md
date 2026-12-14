@@ -26,7 +26,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Descartes und die Fliege an der Decke (Legende) – Koordinaten (2026-12-12)
 - [x] Napier erfindet die Logarithmen (2026-12-13)
 - [x] Zenons Paradox: Achilles und die Schildkröte (2026-12-14)
-- [ ] Hypatia von Alexandria
+- [x] Hypatia von Alexandria (2026-12-15)
 - [ ] Emmy Noether und ihr Satz über Symmetrien
 - [ ] Euler erblindet – und rechnet weiter
 - [ ] Hilberts Hotel mit unendlich vielen Zimmern
