@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-15_hypatia.json
+run: 20261214T235658
+Fertig: https://youtu.be/RRS8Iag8p4A
+Status: private
+VIDEO_ID=RRS8Iag8p4A
+Veröffentlichung geplant: 2026-12-15T16:00:00Z
+rc=0
