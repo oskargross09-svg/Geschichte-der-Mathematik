@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-16_emmy-noether.json
+run: 20261215T235103
+Fertig: https://youtu.be/hnxoCHgbVQA
+Status: private
+VIDEO_ID=hnxoCHgbVQA
+Veröffentlichung geplant: 2026-12-16T16:00:00Z
+rc=0
