@@ -27,7 +27,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Napier erfindet die Logarithmen (2026-12-13)
 - [x] Zenons Paradox: Achilles und die Schildkröte (2026-12-14)
 - [x] Hypatia von Alexandria (2026-12-15)
-- [ ] Emmy Noether und ihr Satz über Symmetrien
+- [x] Emmy Noether und ihr Satz über Symmetrien (2026-12-16)
 - [ ] Euler erblindet – und rechnet weiter
 - [ ] Hilberts Hotel mit unendlich vielen Zimmern
 - [ ] Das Vier-Farben-Problem und der erste Computerbeweis (1976)
