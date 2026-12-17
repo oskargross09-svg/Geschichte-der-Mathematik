@@ -28,7 +28,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Zenons Paradox: Achilles und die Schildkröte (2026-12-14)
 - [x] Hypatia von Alexandria (2026-12-15)
 - [x] Emmy Noether und ihr Satz über Symmetrien (2026-12-16)
-- [ ] Euler erblindet – und rechnet weiter
+- [x] Euler erblindet – und rechnet weiter (2026-12-17)
 - [ ] Hilberts Hotel mit unendlich vielen Zimmern
 - [ ] Das Vier-Farben-Problem und der erste Computerbeweis (1976)
 - [ ] Andrew Wiles beweist Fermats letzten Satz (1994)
