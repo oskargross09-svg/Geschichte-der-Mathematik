@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-17_euler-blind.json
+run: 20261217T000408
+Fertig: https://youtu.be/0CQzI4YaKIc
+Status: private
+VIDEO_ID=0CQzI4YaKIc
+Veröffentlichung geplant: 2026-12-17T16:00:00Z
+rc=0
