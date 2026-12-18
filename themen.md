@@ -30,7 +30,7 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Emmy Noether und ihr Satz über Symmetrien (2026-12-16)
 - [x] Euler erblindet – und rechnet weiter (2026-12-17)
 - [x] Hilberts Hotel mit unendlich vielen Zimmern (2026-12-18)
-- [ ] Das Vier-Farben-Problem und der erste Computerbeweis (1976)
+- [x] Das Vier-Farben-Problem und der erste Computerbeweis (1976) (2026-12-19)
 - [ ] Andrew Wiles beweist Fermats letzten Satz (1994)
 - [ ] Grigori Perelman lehnt eine Million Dollar ab
 - [ ] Die Indiana Pi Bill: Pi per Gesetz (1897)
