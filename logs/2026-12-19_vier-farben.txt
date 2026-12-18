@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-19_vier-farben.json
+run: 20261218T235743
+Fertig: https://youtu.be/OoJmTGmZs_k
+Status: private
+VIDEO_ID=OoJmTGmZs_k
+Veröffentlichung geplant: 2026-12-19T16:00:00Z
+rc=0
