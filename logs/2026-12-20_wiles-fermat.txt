@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-20_wiles-fermat.json
+run: 20261219T235417
+Fertig: https://youtu.be/8UOW-uM6jJ0
+Status: private
+VIDEO_ID=8UOW-uM6jJ0
+Veröffentlichung geplant: 2026-12-20T16:00:00Z
+rc=0
