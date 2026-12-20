@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-21_perelman-million.json
+run: 20261220T235903
+Fertig: https://youtu.be/pBtI9aubhKE
+Status: private
+VIDEO_ID=pBtI9aubhKE
+Veröffentlichung geplant: 2026-12-21T16:00:00Z
+rc=0
