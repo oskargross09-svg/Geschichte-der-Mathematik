@@ -32,6 +32,6 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Hilberts Hotel mit unendlich vielen Zimmern (2026-12-18)
 - [x] Das Vier-Farben-Problem und der erste Computerbeweis (1976) (2026-12-19)
 - [x] Andrew Wiles beweist Fermats letzten Satz (1994) (2026-12-20)
-- [ ] Grigori Perelman lehnt eine Million Dollar ab
+- [x] Grigori Perelman lehnt eine Million Dollar ab (2026-12-21)
 - [ ] Die Indiana Pi Bill: Pi per Gesetz (1897)
 - [ ] Der Rhind-Papyrus: Mathe-Aufgaben aus dem alten Ägypten
