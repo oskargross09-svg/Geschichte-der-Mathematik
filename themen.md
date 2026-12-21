@@ -33,5 +33,5 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Das Vier-Farben-Problem und der erste Computerbeweis (1976) (2026-12-19)
 - [x] Andrew Wiles beweist Fermats letzten Satz (1994) (2026-12-20)
 - [x] Grigori Perelman lehnt eine Million Dollar ab (2026-12-21)
-- [ ] Die Indiana Pi Bill: Pi per Gesetz (1897)
+- [x] Die Indiana Pi Bill: Pi per Gesetz (1897) (2026-12-22)
 - [ ] Der Rhind-Papyrus: Mathe-Aufgaben aus dem alten Ägypten
