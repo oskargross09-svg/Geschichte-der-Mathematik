@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-23_rhind-papyrus.json
+run: 20261222T235437
+Fertig: https://youtu.be/xfXtpYYABeQ
+Status: private
+VIDEO_ID=xfXtpYYABeQ
+Veröffentlichung geplant: 2026-12-23T16:00:00Z
+rc=0
