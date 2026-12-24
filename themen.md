@@ -35,3 +35,4 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Grigori Perelman lehnt eine Million Dollar ab (2026-12-21)
 - [x] Die Indiana Pi Bill: Pi per Gesetz (1897) (2026-12-22)
 - [x] Der Rhind-Papyrus: Mathe-Aufgaben aus dem alten Ägypten (2026-12-23)
+- [x] Keplers Schneeflocke: ein Neujahrsgeschenk aus „Nix“ und die Kepler-Vermutung (1611) (2026-12-24)
