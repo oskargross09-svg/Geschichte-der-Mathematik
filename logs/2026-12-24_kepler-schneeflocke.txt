@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-24_kepler-schneeflocke.json
+run: 20261223T235949
+Fertig: https://youtu.be/r9ktomT0AcQ
+Status: private
+VIDEO_ID=r9ktomT0AcQ
+Veröffentlichung geplant: 2026-12-24T16:00:00Z
+rc=0
