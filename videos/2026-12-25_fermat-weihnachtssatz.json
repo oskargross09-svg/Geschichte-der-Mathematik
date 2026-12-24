@@ -1,0 +1,23 @@
+{
+ "video": "videos/2026-12-25_fermat-weihnachtssatz.mp4",
+ "title": "Fermats Weihnachtsgeschenk: eine Regel für Primzahlen",
+ "description": "Am 25. Dezember 1640 schrieb Pierre de Fermat an Marin Mersenne: Jede Primzahl, die bei Teilung durch 4 den Rest 1 lässt, ist eine Summe von zwei Quadratzahlen. Einen Beweis schickte er nicht mit – den fand erst Leonhard Euler 1749. Heute heisst die Regel „Fermats Weihnachtssatz“.\n\nJeden Tag eine wahre Geschichte aus der Mathematik.\nInhalte KI-gestützt erstellt (Animation und Stimme), Fakten aus den genannten Quellen.\n\nQuellen:\n· MacTutor History of Mathematics (St Andrews), „12th April“ – am 12. April 1749 schrieb Euler an Goldbach, er habe Fermats Satz über Summen zweier Quadrate bewiesen; Fermat hatte ihn 1640 ohne Beweis formuliert\n· Wikipedia, „Fermat's theorem on sums of two squares“ – Brief Fermats an Marin Mersenne vom 25. Dezember 1640 („Fermat's Christmas theorem“), kein Beweis von Fermat; Euler: Briefe an Goldbach vom 6. Mai 1747 und 12. April 1749, Beweis durch unendlichen Abstieg; Beispiele 5, 13, 17, 29 bzw. 3, 7, 11; Zagiers Ein-Satz-Beweis 1990\n· Peter Lynch, thatsmaths.com, „Fermat's Christmas Theorem“ (25.12.2014) – Brief an Mersenne vom Weihnachtstag (25. Dez. 1640); ungerade Primzahl p ist Summe zweier Quadrate genau dann, wenn p ≡ 1 (mod 4)\n· D. Zagier, „A One-Sentence Proof That Every Prime p ≡ 1 (mod 4) Is a Sum of Two Squares“, American Mathematical Monthly 97 (1990), S. 144\n\n#Mathematik #Geschichte #Shorts #PierredeFermat #Weihnachtssatz",
+ "tags": [
+  "Pierre de Fermat",
+  "Weihnachtssatz",
+  "Primzahlen",
+  "Quadratzahlen",
+  "Leonhard Euler",
+  "Weihnachten",
+  "Zahlentheorie",
+  "Geschichte der Mathematik",
+  "Geschichte der Mathematik",
+  "Mathematik",
+  "Mathe",
+  "Geschichte",
+  "Wissen"
+ ],
+ "privacy": "public",
+ "publishAt": "2026-12-25T16:00:00Z",
+ "run": "20261224T235232"
+}
