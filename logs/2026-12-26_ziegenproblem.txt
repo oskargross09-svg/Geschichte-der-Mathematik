@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-26_ziegenproblem.json
+run: 20261225T235708
+Fertig: https://youtu.be/VSCSnJoNWy4
+Status: private
+VIDEO_ID=VSCSnJoNWy4
+Veröffentlichung geplant: 2026-12-26T16:00:00Z
+rc=0
