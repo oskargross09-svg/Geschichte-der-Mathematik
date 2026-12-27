@@ -39,3 +39,4 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Fermats Weihnachtssatz: Brief an Mersenne vom 25. Dezember 1640 – Primzahlen als Summe zweier Quadrate (2026-12-25)
 - [x] Das Ziegenproblem: Marilyn vos Savant, fast 1000 Doktoren und Erdős (Parade, 9. September 1990) (2026-12-26)
 - [x] Hamilton ritzt die Quaternionen-Formel in die Brougham Bridge (Dublin, 16. Oktober 1843) (2026-12-27)
+- [x] Dürers magisches Quadrat in „Melencolia I“: das Jahr 1514 im Zahlenrätsel (2026-12-28)
