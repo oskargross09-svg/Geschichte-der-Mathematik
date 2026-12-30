@@ -41,3 +41,4 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Hamilton ritzt die Quaternionen-Formel in die Brougham Bridge (Dublin, 16. Oktober 1843) (2026-12-27)
 - [x] Dürers magisches Quadrat in „Melencolia I“: das Jahr 1514 im Zahlenrätsel (2026-12-28)
 - [x] Nicolas Bourbaki: der berühmte Mathematiker, den es nie gab (Café Capoulade, 1934; Ralph Boas und „B.O.A.S.“) (2026-12-29)
+- [x] Die Gregorianische Kalenderreform 1582: zehn Tage verschwinden (Lilius, Clavius, Gregor XIII.; Schiers und Grüsch erst 1812) (2026-12-30)
