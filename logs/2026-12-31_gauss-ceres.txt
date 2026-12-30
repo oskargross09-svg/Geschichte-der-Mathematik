@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-31_gauss-ceres.json
+run: 20261230T235705
+Fertig: https://youtu.be/K1oRH39-py4
+Status: private
+VIDEO_ID=K1oRH39-py4
+Veröffentlichung geplant: 2026-12-31T16:00:00Z
+rc=0
