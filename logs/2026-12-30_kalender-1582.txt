@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2026-12-30_kalender-1582.json
+run: 20261230T000214
+Fertig: https://youtu.be/pheqtU-4Xpo
+Status: private
+VIDEO_ID=pheqtU-4Xpo
+Veröffentlichung geplant: 2026-12-30T16:00:00Z
+rc=0
