@@ -43,3 +43,4 @@ Nur wahre Geschichten (Legenden als Legenden kennzeichnen). Mischung aus Epochen
 - [x] Nicolas Bourbaki: der berühmte Mathematiker, den es nie gab (Café Capoulade, 1934; Ralph Boas und „B.O.A.S.“) (2026-12-29)
 - [x] Die Gregorianische Kalenderreform 1582: zehn Tage verschwinden (Lilius, Clavius, Gregor XIII.; Schiers und Grüsch erst 1812) (2026-12-30)
 - [x] Gauss findet die verlorene Ceres wieder (Piazzi, Palermo 1. Januar 1801; Wiederfund Dezember 1801 durch Zach und Olbers) (2026-12-31)
+- [x] Das Brachistochrone-Problem: Johann Bernoulli fordert Europa heraus (Juni 1696, Neujahrs-Programma 1697), Newton löst es in einer Nacht – die Zykloide (2027-01-01)
