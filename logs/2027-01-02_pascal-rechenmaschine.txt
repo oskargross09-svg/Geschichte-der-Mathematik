@@ -1,0 +1,10 @@
+CLIENT_ID: gesetzt
+CLIENT_SECRET: gesetzt
+YOUTUBE_REFRESH_TOKEN: gesetzt
+job: videos/2027-01-02_pascal-rechenmaschine.json
+run: 20270101T235200
+Fertig: https://youtu.be/vwJiH10np_0
+Status: private
+VIDEO_ID=vwJiH10np_0
+Veröffentlichung geplant: 2027-01-02T16:00:00Z
+rc=0
